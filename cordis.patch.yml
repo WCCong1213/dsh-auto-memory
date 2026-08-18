@@ -1,0 +1,7 @@
+# dsh-auto-memory — patch layer
+# 把 dsh-auto-memory 挂进 profile（cordis insert）
+# 机器特定配置（skillDir/pythonBin）由 profile 的 cordis.patch.yml 覆盖提供，
+# 不写死在插件里，保证跨机器可移植。
+- insert:
+    - id: auto-memory
+      name: 'dsh-auto-memory'
